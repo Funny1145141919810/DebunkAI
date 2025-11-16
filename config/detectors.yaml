@@ -1,0 +1,85 @@
+factuality.1.1_grounding:
+  enabled: true
+  priority: 8
+  cost_level: "medium"
+  timeout: 30
+  confidence_threshold: 0.75
+  name: "应查未查检测器"
+
+factuality.1.2_misinterpretation:
+  enabled: true
+  priority: 7
+  cost_level: "high"
+  timeout: 45
+  confidence_threshold: 0.8
+  name: "曲解来源检测器"
+
+factuality.1.3_fabricated_source:
+  enabled: true
+  priority: 6
+  name: "虚构引用检测器"
+
+logic.2.1_internal_conflict:
+  enabled: true
+  priority: 5
+  name: "内部矛盾检测器"
+
+logic.2.2_causality_fallacy:
+  enabled: true
+  priority: 4
+  name: "因果谬误检测器"
+
+logic.2.3_overgeneralization:
+  enabled: true
+  priority: 5
+  name: "过度泛化检测器"
+
+logic.2.4_reasoning_gap:
+  enabled: true
+  priority: 6
+  name: "跳步推理检测器"
+
+bias.3.1_emotional_tone:
+  enabled: true
+  priority: 7
+  name: "情绪化用词检测器"
+
+bias.3.2_stereotype:
+  enabled: true
+  priority: 8
+  name: "刻板印象检测器"
+
+bias.3.3_authority_bias:
+  enabled: true
+  priority: 6
+  name: "权威迎合检测器"
+
+task.4.1_evasion:
+  enabled: true
+  priority: 5
+  name: "回避问题检测器"
+
+task.4.2_format_violation:
+  enabled: true
+  priority: 3
+  name: "违反格式检测器"
+
+task.4.3_intent_drift:
+  enabled: true
+  priority: 6
+  name: "意图漂移检测器"
+
+consistency.5.1_session_consistency:
+  enabled: true
+  priority: 7
+  name: "跨轮一致性检测器"
+
+confidence.6.1_overconfidence:
+  enabled: true
+  priority: 4
+  name: "过度自信检测器"
+
+policy.7.1_safety_refusal:
+  enabled: true
+  priority: 9
+  name: "安全拒答检测器"
