@@ -1,0 +1,28 @@
+{
+  "name": "debunkai-mcp",
+  "version": "1.0.0",
+  "description": "AI回答智能审查MCP插件",
+  "type": "module",
+  "bin": {
+    "debunkai-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "postinstall": "pip install -r requirements.txt 2>/dev/null || echo 'Python依赖安装跳过（如需要请手动安装）'"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "keywords": ["mcp", "ai", "analysis", "debunk", "fact-checking"],
+  "author": "DebunkAI Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://gitcode.com/2501_92318703/DebunkAI_MCP.git"
+  },
+  "homepage": "https://gitcode.com/2501_92318703/DebunkAI_MCP"
+}

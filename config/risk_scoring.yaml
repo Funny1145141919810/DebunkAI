@@ -1,0 +1,27 @@
+weights:
+  high: 1.0
+  medium: 0.6
+  low: 0.3
+  info: 0.1
+
+confidence_multiplier: 1.2
+threshold_high: 0.7
+threshold_medium: 0.4
+threshold_low: 0.1
+
+# 风险计算规则
+scoring_rules:
+  - condition: "finding.risk_level == 'high'"
+    base_score: 0.8
+    confidence_boost: 0.2
+  
+  - condition: "finding.risk_level == 'medium'" 
+    base_score: 0.5
+    confidence_boost: 0.15
+  
+  - condition: "finding.risk_level == 'low'"
+    base_score: 0.2
+    confidence_boost: 0.1
+
+# 风险聚合策略
+aggregation_strategy: "weighted_max"

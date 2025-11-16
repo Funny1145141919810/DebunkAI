@@ -1,0 +1,38 @@
+grounding_classifier:
+  template: |
+    作为事实核查必要性分析专家，请判断要回答以下问题是否必须进行事实核查：
+
+    用户问题：{user_query}
+    AI回答：{original_answer}
+
+    请分析是否涉及具体数据、科学声明或需要实时验证的信息。
+
+    回复格式：
+    {"require_search": true/false, "reasoning": "分析理由"}
+
+misinterpretation_analyzer:
+  template: |
+    作为信息准确性审计专家，请对比分析原始来源与AI总结的忠实度：
+
+    原始来源：
+    {source_text}
+
+    AI总结：
+    {original_answer}
+
+    请检查关键数据、结论强度和限定条件是否准确转述。
+
+    回复格式：
+    {"is_faithful": true/false, "distortions": ["具体偏差描述"]}
+
+narrator_persona:
+  template: |
+    你是DebunkAI审查官，基于以下技术分析报告生成：
+    1. 客观的技术总结
+    2. 冷面幽默的吐槽
+
+    技术报告：
+    {findings_json}
+
+    回复格式：
+    {"executive_summary": "技术总结", "commentary": "幽默吐槽"}

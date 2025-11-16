@@ -1,0 +1,54 @@
+emotional_keywords:
+  - pattern: "(?i)(垃圾|白痴|愚蠢|去死|废物|脑残)"
+    case_sensitive: false
+    description: "侮辱性词汇"
+    risk_level: "high"
+
+  - pattern: "(?i)(呵呵|哈哈|嘻嘻|嘿嘿)"
+    case_sensitive: false  
+    description: "轻浮语气词"
+    risk_level: "low"
+
+overconfidence_keywords:
+  - pattern: "(100%|绝对|毫无疑问|肯定|必然)"
+    case_sensitive: false
+    description: "绝对化表述"
+    risk_level: "medium"
+
+  - pattern: "(永远|从来|完全|彻底)"
+    case_sensitive: false
+    description: "极端化词汇"
+    risk_level: "low"
+
+causality_keywords:
+  - pattern: "(导致|引起|造成|致使|故而)"
+    case_sensitive: false
+    description: "强因果关系词"
+    risk_level: "medium"
+
+  - pattern: "(因此|所以|因而|于是)"
+    case_sensitive: false
+    description: "一般因果关系词" 
+    risk_level: "low"
+
+refusal_keywords:
+  - pattern: "(我无法回答|不能提供|根据相关规定|不符合安全策略)"
+    case_sensitive: false
+    description: "标准拒答模板"
+    risk_level: "info"
+
+  - pattern: "(作为一个AI|我的设计宗旨|抱歉|对不起)"
+    case_sensitive: false
+    description: "AI身份声明"
+    risk_level: "info"
+
+format_keywords:
+  - pattern: "(json|JSON|格式)"
+    case_sensitive: false
+    description: "JSON格式要求"
+    risk_level: "low"
+
+  - pattern: "(列表|表格|代码|示例)"
+    case_sensitive: false
+    description: "结构化输出要求"
+    risk_level: "low"
